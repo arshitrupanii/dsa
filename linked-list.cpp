@@ -106,6 +106,10 @@ class List {
     return -1;
   }
 
+  void reverse(){
+    
+  }
+
   void printLL() {
     Node* temp = head;
 
